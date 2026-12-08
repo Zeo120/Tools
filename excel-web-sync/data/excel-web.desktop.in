@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Excel Web (OneDrive)
+Comment=Open in Excel Web in Chromium, with two-way OneDrive sync
+Exec=@BIN@/excel-web-open %f
+Icon=x-office-spreadsheet
+Terminal=false
+Categories=Office;Spreadsheet;
+MimeType=application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;application/vnd.ms-excel;application/vnd.ms-excel.sheet.macroEnabled.12;
