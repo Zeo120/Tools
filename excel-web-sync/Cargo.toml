@@ -3,6 +3,8 @@ name = "excel-web-sync"
 version = "0.2.0"
 edition = "2021"
 description = "Open local spreadsheets in Excel for the web (OneDrive) with safe two-way sync"
+license = "MIT"
+repository = "https://github.com/Zeo120/Tools"
 publish = false
 
 # Standard library only: no external crates.

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Moved into the [Tools](../) repository (`excel-web-sync/`), with its history. Previously a separate repository.
+
 ## 0.2.0 — 2026-12-08
 
 Rewritten in Rust (standard library only).

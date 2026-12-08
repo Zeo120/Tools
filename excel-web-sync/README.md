@@ -35,6 +35,13 @@ Before replacing a local file, the tool keeps the previous version in `~/.local/
 
 Changes are detected by comparing OneDrive's QuickXorHash with the local file's hash (computed locally, so checking the file costs nothing). The cell-level check reads the `.xlsx` directly and compares constant cells only; formula cells are skipped because different programs store them differently. Sync state for each file is stored in `~/.local/state/excel-web/`.
 
+Part of the [Tools](../) collection.
+
+```sh
+git clone https://github.com/Zeo120/Tools.git
+cd Tools/excel-web-sync
+```
+
 ## Requirements
 
 Rust (to build), `rclone`, `curl`, `chromium`, `notify-send`, `setsid`
@@ -129,3 +136,7 @@ To check the hash and cell reader against real files (compare with `rclone hashs
 ```sh
 VERIFY_FILES="$(ls ~/some/*.xlsx)" cargo test --release -- --ignored --nocapture dump
 ```
+
+## License
+
+MIT, see the [LICENSE](../LICENSE) file at the root of this repository.
